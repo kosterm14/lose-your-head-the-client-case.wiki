@@ -1,4 +1,4 @@
-## Kampvuursessie🔥 - Nazneen samenvatting (Kampvuursessie) vanuit huis aan teamleden!!
+##  Nazneen samenvatting (Kampvuursessie 🔥) vanuit huis aan teamleden!!
 
 ### Hoe ging de samenwerking? Wat ging goed?
 
