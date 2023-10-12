@@ -1,4 +1,4 @@
-##  Nazneen samenvatting (Kampvuursessie 🔥) vanuit huis aan teamleden!!
+##  Nazneen samenvatting (Kampvuursessie 🔥) vanuit huis aan teamleden🛏️!!
 
 ### Hoe ging de samenwerking? Wat ging goed?
 
@@ -17,7 +17,7 @@ Misschien beter de standups voorbereiden, vragen bedenken wat je wilt stellen ti
 **Teamdoel:** We hebben standups gehad en communicatie via Whatsapp ging goed. Ik zelf heb niet zo opgelet betreft Code conventies en het bijhouden van de projectboard, dus dat moet ik de volgende keer beter doen!
 
 
-### Tops - complimenten!
+### Tops - complimenten🫂!
 
 Danique: Goede communicatie. Fijn en goed dat je de wiki en read me heb bijgehouden en geschreven.
 
