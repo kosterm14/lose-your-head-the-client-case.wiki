@@ -57,3 +57,31 @@ Tobias: Communicatie ging goed.
 Nazneen: Altijd bereikbaar en het samenwerking ging goed (kennisclips pagina).
 
 Mijn tip voor ons team: Tijdens de stand-up hadden we het over hoe ver we zijn, waarbij sommigen van ons hun opdracht toonden en anderen niet. Misschien moeten we onze stand-ups de volgende keer beter voorbereiden.
+
+***
+
+##  Danique samenvatting (Kampvuursessie 🔥)
+
+### Hoe ging de samenwerking? Wat ging goed?
+
+Ik vond dit een prima samenwerking. Niet iedereen was altijd aanwezig, vanwege ziek zijn, maar dit belemmerde ons project niet. We hebben echt goed gecommuniceerd en konden alles zeggen tegen elkaar. Ook hebben we twee standups gehouden en heeft iedereen zich goed bezig gehouden met zijn taak.
+
+### Volgende keer beter als team, Wat ging er minder goed?
+
+Een paar uit het team waren veel ziek, waardoor we elkaar minder zagen, maar hier konden ze natuurlijk niks aan doen. Verder hadden we het opstarten in hygraph misschien iets meer moeten onderzoeken allemaal. Dit was best moeilijk, maar Marco wist hier gelukkig veel van.
+
+### Doelen behaald die in het team canvas staan?
+
+Mijn doel was leren werken met Hygraph en een filtersysteem maken. Dit is gelukkig beide gelukt. Verder ben ik ook echt blij met het team. We hebben een leuk team en iedereen kan elkaar helpen.
+
+### Tops - complimenten🫂!
+
+Marwa: Je nam veel initiatief en was altijd bereikbaar.
+
+Marco: Je was veel aanwezig en wist veel van Hygraph. Verder probeerde je mij ook te helpen met filteren.
+
+Tobias: Je wist in bijna 1 dag jouw eigen taak te doen. Respect hiervoor.
+
+Nazneen: Ondanks dat je erg ziek was heb je erg goed gecommuniceerd, geschetst en je eigen taak afgerond.
+
+Mijn tip voor ons team: Ik ben het ook eens over de standups. Hier hadden we allemaal beter de code kunnen laten zien van wat we hadden en zo zouden we elkaar ook kunnen helpen.
