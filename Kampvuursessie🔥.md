@@ -85,3 +85,32 @@ Tobias: Je wist in bijna 1 dag jouw eigen taak te doen. Respect hiervoor.
 Nazneen: Ondanks dat je erg ziek was heb je erg goed gecommuniceerd, geschetst en je eigen taak afgerond.
 
 Mijn tip voor ons team: Ik ben het ook eens over de standups. Hier hadden we allemaal beter de code kunnen laten zien van wat we hadden en zo zouden we elkaar ook kunnen helpen.
+
+***
+
+##  Tobias samenvatting (Kampvuursessie 🔥)
+
+### Hoe ging de samenwerking? Wat ging goed?
+
+Ik vond het overzicht heel goed behouden tijdens deze sprint, dit kwam door de stand ups die we minimaal 1x per week hielden en de communicatie binnen en buiten schooltijden. Verder waren er wat hindernissen doordat er wat teamleden ziek waren (waaronder ik) maar ondanks dat en ik tevreden met de voortgang die we hebben gemaakt.
+
+### Volgende keer beter als team, Wat ging er minder goed?
+Het zou beter zijn als er wat meer fysieke aanwezigheid zou zijn. Ook zou het nuttig zijn om persoonlijke progressie te laten zien in plaats van alleen vertellen wat er af is en wat niet.
+
+
+### Doelen behaald die in het team canvas staan?
+
+
+
+
+### Tops - complimenten🫂!
+
+Danique: Lekker vaak aanwezig en motiverend om mee te werken.
+
+Marco: Erg behulpzaam en toont veel inzet.
+
+Marwa: Creatieve ideeën en geeft veel goeie input.
+
+Nazneen: Hard gewerkt ondanks de ziekheid, erg veel doorzettingsvermogen.
+
+Mijn tip voor ons team: Vaker progressie updates geven tijdens de standups, meer fysieke aanwezigheid.
