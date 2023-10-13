@@ -27,6 +27,7 @@ Tobias: Goede communicatie, goeie debriefing geschreven.
 
 Marwa: Goede communicatie, fijne samenwerking met het maken van ons pagina (kennisclips pagina).
 
+<br></br>
 
 ***
 
