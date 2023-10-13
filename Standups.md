@@ -1,4 +1,4 @@
-## Teams meeting
+## Teams meeting 1
 Wij hebben een tussentijdse teams meeting gehouden. Hierin bespraken wij hoe we ervoor stonden en wat er nog moest gebeuren. 
 
 Wat zijn onze prioriteiten?
@@ -19,4 +19,7 @@ Iedereen heeft een praatje gedaan.
 * Marco: Responsive maken en filteren.
 * Tobias: De tekenruimte maken.
 * Danique: Filteren.
+
+<img width="590" alt="Screenshot 2023-10-09 at 15 17 20" src="https://github.com/kosterm14/lose-your-head-the-client-case/assets/112861555/fc528002-7082-457f-aa33-b93329ef9605">
+
 
