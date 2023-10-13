@@ -27,3 +27,30 @@ Tobias: Goede communicatie, goeie debriefing geschreven.
 
 Marwa: Goede communicatie, fijne samenwerking met het maken van ons pagina (kennisclips pagina).
 
+
+##  Marwa samenvatting (Kampvuursessie 🔥)
+
+### Hoe ging de samenwerking? Wat ging goed?
+
+De afgelopen drie weken was ik ook een paar keer afwezig vanwege ziekte. Ik vond dat de samenwerking zowel op school als online goed verliep. Iedereen had taken te vervullen en we hebben slechts enkele dingen gezamenlijk gedaan, zoals het datamodel, de debriefing en een beetje hygraph. Daarna ging iedereen gewoon verder met zijn eigen taak.
+
+### Volgende keer beter als team, Wat ging er minder goed?
+
+Ik was ongeveer anderhalve week afwezig vanwege ziekte en andere persoonlijke redenen. Hierdoor kon ik me niet richten op mijn persoonlijke doel. Volgende keer zal ik proberen wel aanwezig te zijn.
+
+### Doelen behaald die in het team canvas staan?
+
+Mijn doel om hygraph goed te leren beheersen heb ik nog niet bereikt, maar het doel om goed met elkaar te communiceren hebben we wel bereikt.
+
+
+### Tops - complimenten🫂!
+
+Danique: Je had de wiki en read goed bijgehouden! Communiceren ging ook goed.
+
+Marco: Altijd bereikbaar en klaar om te helpen.
+
+Tobias: Communicatie ging goed.
+
+Nazneen: Altijd bereikbaar en het samenwerking ging goed (kennisclips pagina).
+
+Mijn tip voor ons team: Tijdens de stand-up hadden we het over hoe ver we zijn, waarbij sommigen van ons hun opdracht toonden en anderen niet. Misschien moeten we onze stand-ups de volgende keer beter voorbereiden.
