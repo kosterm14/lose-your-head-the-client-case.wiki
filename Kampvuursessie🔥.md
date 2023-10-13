@@ -114,3 +114,29 @@ Marwa: Creatieve ideeën en geeft veel goeie input.
 Nazneen: Hard gewerkt ondanks de ziekheid, erg veel doorzettingsvermogen.
 
 Mijn tip voor ons team: Vaker progressie updates geven tijdens de standups, meer fysieke aanwezigheid.
+
+
+##  Marco
+
+### Hoe ging de samenwerking? Wat ging goed?
+
+
+### Volgende keer beter als team, Wat ging er minder goed?
+We kunnen in een volgend project meer werken als team. Ik had nu meer het gevoel dat we een paar studenten waren die gewoon werkten aan dezelfde opdracht in plaats van een team.
+
+### Doelen behaald die in het team canvas staan?
+Mijn persoonlijke doel 
+
+> Een product leveren dat voldoet aan de wensen van de opdrachtgever. Een hoog genoeg niveau bereiken van Hygraph waarmee ik mijn team kan helpen.
+
+Ik heb naar mijn mening mijn persoonlijke doel behaald. Ik heb geleerd GraphQL te gebruiken om zo data van Hygraph in te laden. Hiermee heb ik goed mijn team weten te helpen. Het product voldeed ook aan de wensen van de opdrachtgever.
+
+### Tops - complimenten🫂!
+
+Marwa: 
+
+Danique: 
+
+Tobias:
+
+Nazneen: 
