@@ -28,6 +28,8 @@ Tobias: Goede communicatie, goeie debriefing geschreven.
 Marwa: Goede communicatie, fijne samenwerking met het maken van ons pagina (kennisclips pagina).
 
 
+***
+
 ##  Marwa samenvatting (Kampvuursessie 🔥)
 
 ### Hoe ging de samenwerking? Wat ging goed?
