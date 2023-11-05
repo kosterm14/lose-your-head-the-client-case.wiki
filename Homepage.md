@@ -8,7 +8,7 @@ Het responsive maken van deze pagina gaat moeilijk worden omdat de pagina bestaa
 
 <img src= "https://github.com/kosterm14/lose-your-head-the-client-case/assets/61830362/be08f447-4c7e-4e32-9526-ed2972ec2eb2" width= 50%>
 
-Zoals hierboven te zien zitten deze hexagons in een 3 bij 9 grid om ze zo te positioneren. Om een mobiele versie te maken zou ik een nieuw grid moeten maken en deze hexagons hier in moeten zetten op de juiste posities.
+Zoals hierboven te zien zitten deze hexagons in een 3 bij 9 grid om ze zo te positioneren. Om een mobiele versie te maken zou ik een nieuw grid moeten maken met behulp van media query's en deze hexagons hier in moeten zetten op de juiste posities.
 
 ## Ontwerpen
 Ik begon door een schets te maken van hoe de hexagons eruit zouden zien op een mobiel. Dit grid heb ik 4 breed gemaakt in plaats van 9.
