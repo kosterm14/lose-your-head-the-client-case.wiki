@@ -16,7 +16,24 @@ Ik begon door een schets te maken van hoe de hexagons eruit zouden zien op een m
 <img src= "https://github.com/kosterm14/lose-your-head-the-client-case/assets/61830362/fe481e9f-201e-47fb-87a5-6b2d8ccfeb81" width= 30%>
 
 ## Bouwen
-Ik heb dit ontwerp gerealiseerd door doormiddel van media query's het grid aan te passen. Hieronder is bijvoorbeeld de code van de blauwe hexagon
+Ik had meteen problemen met hoe het oude hexagon is opgesteld toen ik probeerde te kijken he het er nu uitzag op een mobiel formaat.
+
+<img src= "https://github.com/kosterm14/lose-your-head-the-client-case/assets/61830362/19d6750f-a63a-440a-a0c9-aeb568761ebc" width= 30%>
+
+Om een of andere reden bleef alles precies hetzelfde, alleen kleiner. Ook was het niet gecentreerd op de pagina.
+
+Ik heb het gecentreerd gekregen door `display: flex` op de body te zetten als de pagina op mobiel formaat is. Dit deed ik met media query's.
+
+```
+@media (max-width: 31em) {
+    body {
+       display: flex;
+    }
+}
+```
+Ik heb ervoor gekozen alle elementen 1 voor 1 te positioneren om zo niet overloaded te worden door het grid. Ik heb alles eerst op `display: none` gezet en toonde steeds 1 voor 1 een element en ging zo te werk.
+
+Ik heb het ontwerp uiteindelijk gerealiseerd door doormiddel van media query's het grid aan te passen. Hieronder is bijvoorbeeld de code van de blauwe hexagon
 
 ``` html
 // Desktop
